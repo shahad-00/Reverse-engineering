@@ -1,3 +1,5 @@
+# Lab 2: Writing and Assembling Assembly
+
 Writing an Assembly program named hello.asm using Mousepad and saving it to the Downloads folder in Kali Linux. The program prints “Hello, World!” and then exits.
 
 <img width="857" height="645" alt="Screenshot 2025-11-04 010701" src="https://github.com/user-attachments/assets/35f52109-2efe-4cdc-8434-45baa5176501" />

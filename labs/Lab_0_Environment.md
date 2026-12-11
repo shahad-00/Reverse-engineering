@@ -1,4 +1,4 @@
-# Lab 1: Setting Up the Reverse Engineering Environment
+# Lab 0: Setting Up the Reverse Engineering Environment
 
 - Download and install VirtualBox to run a virtual machine.
 - Set up and run Kali Linux inside VirtualBox.
