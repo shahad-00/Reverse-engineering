@@ -1,3 +1,5 @@
+# Lab 3: Static Analysis with IDA
+
 Reviewing a LetsDefend guide on installing IDA on Linux.
 
 <img width="606" height="352" alt="Picture1" src="https://github.com/user-attachments/assets/c2e7e383-7619-4a29-b71f-96ffdb0fa71a" />

@@ -1,3 +1,5 @@
+# Lab 1: Compiling C and Java Programs
+
 Writing a simple Java program named HelloWorld.java to print “Hello, World from Java!” to the screen and saving the file to the Desktop.
 
 <img width="525" height="309" alt="Screenshot 2025-10-14 131713" src="https://github.com/user-attachments/assets/3390f766-debf-4085-8495-fafae5465f33" />
